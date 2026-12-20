@@ -78,3 +78,11 @@ description: Rongcheng Zhang
 
 再次强调，以上仅是一个23岁年轻人的**一家之言**，仅供参考。如果想交流一些问题，可以加我**微信fadinger**，后续还会对这篇文字进行增删改。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **109** 篇，所属章节：**附录**  
+
+上一篇：[← 108. 上海交通大学CS生存指南--番外篇1](shang-hai-jiao-tong-da-xue-cs-sheng-cun-zhi-nan-fan-wai-pian-1.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[110. 本科毕业之后 →](../sjtu-application.md)
+<!-- reading-nav-end -->

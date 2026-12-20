@@ -64,3 +64,11 @@ description: By Che Chen
 
 如果是就业党，很不推荐，除非你转行去了CS，否则就业竞争力非常的低（也就只能去TpLink20W这种白菜合同了），至少得是一个研究生，议价能力强很多，虽然几年后，不知道研究生的学位含金量还有多少，但是总的来说，全都是研究生之后，没有本科生还好就业的道理。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **79** 篇，所属章节：**附录**  
+
+上一篇：[← 78. 电院IEEE试点班介绍-1](dian-yuan-ieee-shi-dian-ban-jie-shao-1.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[80. 电院计算机系13级同学分享 →](dian-yuan-ji-suan-ji-xi-13-ji-tong-xue-fen-xiang.md)
+<!-- reading-nav-end -->

@@ -49,3 +49,11 @@ description: By Lianke Qin
 
 “懂得很多道理，却依旧过不好这一生”。以后阅读这本小册子的人可能千千万，但大家毕业后的境遇会千差万别，这可能是由于同学们认知能力、运气与机遇、执行能力、家里提供的支持等等不同所导致的。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **7** 篇，所属章节：**立志篇**  
+
+上一篇：[← 6. 欢迎来到上海交通大学](huan-ying-lai-dao-shang-hai-jiao-tong-da-xue.md)　|　[返回目录](../SUMMARY.md)　|　下一篇：[8. 失败的思维方式 →](shi-bai-de-si-wei-fang-shi/README.md)
+<!-- reading-nav-end -->

@@ -12,3 +12,11 @@
 
 今天，你学了多少？
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **12** 篇，所属章节：**立志篇**  
+
+上一篇：[← 11. 反对PUA](fan-dui-pua.md)　|　[返回目录](../SUMMARY.md)　|　下一篇：[13. 你的身价是多少 →](ni-de-shen-jia-shi-duo-shao.md)
+<!-- reading-nav-end -->

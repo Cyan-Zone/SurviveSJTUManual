@@ -133,3 +133,11 @@ workaround:
  </picture>
 </a>
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **1** 篇，所属章节：**首页**  
+
+上一篇：无　|　[返回目录](SUMMARY.md)　|　下一篇：[2. 旧版声明 →](xu/sheng-ming.md)
+<!-- reading-nav-end -->

@@ -48,3 +48,11 @@ description: By Wenda Tang
 
 说了这么多，整体而言，如果是希望拿密大本科学位或者出国读研，可以来密院；如果希望打下扎实的计算机基础，或者希望在科研方面和学界大佬尽早联系，去电院和软院可能更合适哦。路都是活的，希望大家能找到相对适合自己的那条。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **83** 篇，所属章节：**附录**  
+
+上一篇：[← 82. 电院信息安全16级同学分享](dian-yuan-xin-xi-an-quan-16-ji-tong-xue-fen-xiang.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[84. 机动学院机械工程专业15级同学分享 →](ji-dong-xue-yuan-ji-xie-gong-cheng-zhuan-ye-15-ji-tong-xue-fen-xiang.md)
+<!-- reading-nav-end -->

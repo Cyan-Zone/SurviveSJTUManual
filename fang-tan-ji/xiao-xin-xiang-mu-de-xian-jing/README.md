@@ -8,3 +8,11 @@
 
 交大的绝大多数所谓项目，都是极其空泛的。不要寄希望于通过做一些项目“发现”自身的学习兴趣。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **39** 篇，所属章节：**访谈集**  
+
+上一篇：[← 38. 进度控制](../guan-li-zhe-de-zhi-hui/jin-du-kong-zhi.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[40. 辨别项目的质量 →](bian-bie-xiang-mu-de-zhi-liang.md)
+<!-- reading-nav-end -->

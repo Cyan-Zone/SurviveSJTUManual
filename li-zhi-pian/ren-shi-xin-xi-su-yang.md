@@ -54,3 +54,11 @@ description: By Yikai Yang
   - [信息检索](https://www.icourse163.org/course/WHU-29001)
   - [信息鉴别](https://zhuanlan.zhihu.com/p/570534448)
   - [上网隐私保护](https://www.bilibili.com/video/BV17p4y1Y7BB/)
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **16** 篇，所属章节：**立志篇**  
+
+上一篇：[← 15. 总有更值得做的事情](zong-you-geng-zhi-de-zuo-de-shi-qing.md)　|　[返回目录](../SUMMARY.md)　|　下一篇：[17. 做研究的兴趣 →](zuo-yan-jiu-de-xing-qu.md)
+<!-- reading-nav-end -->

@@ -4,3 +4,11 @@
 
 管理，绝对不应该是我们在自己专业上一无是处之后的借口。通往成功管理者的道路，甚至比做技术精英来的更加艰辛！
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **33** 篇，所属章节：**访谈集**  
+
+上一篇：[← 32. 一些常见误区](../zuo-zhen-zheng-de-yan-jiu/yi-xie-chang-jian-wu-qu.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[34. 御人先御己 →](yu-ren-xian-yu-ji.md)
+<!-- reading-nav-end -->

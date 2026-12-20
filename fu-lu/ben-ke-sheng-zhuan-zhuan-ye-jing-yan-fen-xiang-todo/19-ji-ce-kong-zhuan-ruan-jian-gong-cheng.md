@@ -216,3 +216,11 @@ b.关于对面试的准备：
 
 [http://bjwb.seiee.sjtu.edu.cn/bkjwb/info/16647.htm](http://bjwb.seiee.sjtu.edu.cn/bkjwb/info/16647.htm)
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **95** 篇，所属章节：**附录**  
+
+上一篇：[← 94. 19级工科平台转软件工程分享](19-ji-chuan-yuan-zhuan-ruan-jian-gong-cheng-fen-xiang.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[96. 本科转学经验分享TODO →](../ben-ke-zhuan-xue-jing-yan-fen-xiang-todo/README.md)
+<!-- reading-nav-end -->

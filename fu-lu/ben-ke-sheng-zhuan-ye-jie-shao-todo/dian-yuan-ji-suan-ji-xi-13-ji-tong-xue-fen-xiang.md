@@ -50,3 +50,11 @@ description: 本文转载于Ivan Yang学长公众号三年前的小结，已获�
 
 
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **80** 篇，所属章节：**附录**  
+
+上一篇：[← 79. 电院电子系信息工程专业17级同学分享](dian-yuan-dian-zi-xi-xin-xi-gong-cheng-zhuan-ye-17-ji-tong-xue-fen-xiang.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[81. CS自救指北 →](cs-zi-jiu-zhi-bei.md)
+<!-- reading-nav-end -->

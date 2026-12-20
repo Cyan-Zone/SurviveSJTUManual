@@ -13,3 +13,11 @@
 * 将垃圾邮件过滤级别调整为0，并将垃圾邮件通知间隔从1周改为1天
 
 希望诸君能及时了解到自己的面试通知和录取Offer，预祝诸君前程似锦。
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **75** 篇，所属章节：**生存技巧**  
+
+上一篇：[← 74. 学术灌水](xue-shu-guan-shui.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[76. 本科生专业介绍TODO →](../../fu-lu/ben-ke-sheng-zhuan-ye-jie-shao-todo/README.md)
+<!-- reading-nav-end -->

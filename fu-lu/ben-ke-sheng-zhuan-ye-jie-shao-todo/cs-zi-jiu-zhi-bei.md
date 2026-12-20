@@ -72,3 +72,11 @@ Matt Might 在 [What every computer science major should know](http://matt.might
 
 最后，我想大学生活还是佛系一点好。有人在内卷里失去了自己最宝贵的品质；有人在追随他人的道路上奋力奔跑。不论如何，年轻永远是最宝贵的财富。人生的路很长，我也不过在[从一个坑跳到另一个坑](https://dev.bbs.sjtu.edu.cn/t/topic/853/28)。只要把这些过往都当成一份宝贵的经历，便能释然。不去追求成功，而去追求自身的成长，找到自己可以持续投入的东西，这或许是我们大学四年的长久目标。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **81** 篇，所属章节：**附录**  
+
+上一篇：[← 80. 电院计算机系13级同学分享](dian-yuan-ji-suan-ji-xi-13-ji-tong-xue-fen-xiang.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[82. 电院信息安全16级同学分享 →](dian-yuan-xin-xi-an-quan-16-ji-tong-xue-fen-xiang.md)
+<!-- reading-nav-end -->

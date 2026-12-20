@@ -16,3 +16,11 @@
 
 本书编委会
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **2** 篇，所属章节：**序**  
+
+上一篇：[← 1. README](../README.md)　|　[返回目录](../SUMMARY.md)　|　下一篇：[3. 新版声明 →](xin-ban-sheng-ming-todo.md)
+<!-- reading-nav-end -->

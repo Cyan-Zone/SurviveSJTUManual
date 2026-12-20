@@ -89,3 +89,11 @@
    * 如果你的目标是为了脱离冷门专业，建议志愿好好搭配。如果你有目标兴趣，那就直接冲吧！
 8. 后记 最后再次感谢为我提供帮助的几位非常nice的学长学姐。希望大家都能学到自己喜欢的专业。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **94** 篇，所属章节：**附录**  
+
+上一篇：[← 93. 19级测控技术与仪器转信息安全](19-ji-ce-kong-ji-shu-yu-yi-qi-zhuan-xin-xi-an-quan.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[95. 19级测控转软件工程 →](19-ji-ce-kong-zhuan-ruan-jian-gong-cheng.md)
+<!-- reading-nav-end -->

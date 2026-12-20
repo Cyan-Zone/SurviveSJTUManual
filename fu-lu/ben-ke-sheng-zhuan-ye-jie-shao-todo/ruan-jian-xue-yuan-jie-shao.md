@@ -42,3 +42,11 @@ description: '本篇文章由知乎问题https://www.zhihu.com/question/32660397
 
 由于计算机系吸引了大量考研火力，软件学院专硕考研难度不高，每年进入复试的线一般与校级工科大类复试线持平，本系同学考研本系的一半以上可以上岸，在复试中相比外校同学也有较大优势。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **88** 篇，所属章节：**附录**  
+
+上一篇：[← 87. 会计学15级同学分享](hui-ji-xue-15-ji-tong-xue-fen-xiang.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[89. ACM班小透明分享 →](acm-ban-xiao-tou-ming-fen-xiang.md)
+<!-- reading-nav-end -->

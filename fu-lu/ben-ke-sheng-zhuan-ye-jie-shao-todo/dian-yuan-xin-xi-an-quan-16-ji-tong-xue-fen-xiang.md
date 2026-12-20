@@ -110,3 +110,11 @@ description: By Jiajun Du
 
 第三，部分课程的历年考题和大作业几乎不会变化。对于考题来说，完全可以搞到往年试题（记忆版），对于大作业，也有[https://github.com/SJTU-SCS/awesome-scs](https://github.com/SJTU-SCS/awesome-scs)供参考。仅仅为了提高分数可以进行参考，但是要提升自己能力，还是得多花心思。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **82** 篇，所属章节：**附录**  
+
+上一篇：[← 81. CS自救指北](cs-zi-jiu-zhi-bei.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[83. 密西根学院15级ECE同学介绍 →](mi-xi-gen-xue-yuan-15-ji-ece-tong-xue-jie-shao.md)
+<!-- reading-nav-end -->

@@ -229,3 +229,11 @@ description: By Jiajun Du
 
 这就是关于上海交大转专业的事情了，大家有什么想法呢，欢迎在评论区告诉小编一起讨论哦！
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **54** 篇，所属章节：**生存技巧**  
+
+上一篇：[← 53. 上海应届毕业生落户不完整指南](../fang-tan-ji/po-jie-liu-hu-zheng-ce/shang-hai-ying-jie-bi-ye-sheng-luo-hu-bu-wan-zheng-zhi-nan.md)　|　[返回目录](../SUMMARY.md)　|　下一篇：[55. 选课原则与选课技巧 →](untitled/README.md)
+<!-- reading-nav-end -->

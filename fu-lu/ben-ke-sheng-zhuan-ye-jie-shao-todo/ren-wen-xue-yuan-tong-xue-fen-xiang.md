@@ -46,3 +46,11 @@
 
 视野不够开阔，跨理工科学习有些困难。很多事情没有流程化，办事或许存在困难等。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **85** 篇，所属章节：**附录**  
+
+上一篇：[← 84. 机动学院机械工程专业15级同学分享](ji-dong-xue-yuan-ji-xie-gong-cheng-zhuan-ye-15-ji-tong-xue-fen-xiang.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[86. 数学系14级同学分享 →](shu-xue-xi-14-ji-tong-xue-fen-xiang.md)
+<!-- reading-nav-end -->

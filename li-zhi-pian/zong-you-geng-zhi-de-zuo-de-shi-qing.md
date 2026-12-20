@@ -12,3 +12,11 @@
 
 总有更值得做的事。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **15** 篇，所属章节：**立志篇**  
+
+上一篇：[← 14. 正确地浪费剩下的时间](zheng-que-di-lang-fei-sheng-xia-de-shi-jian.md)　|　[返回目录](../SUMMARY.md)　|　下一篇：[16. 认识信息素养 →](ren-shi-xin-xi-su-yang.md)
+<!-- reading-nav-end -->

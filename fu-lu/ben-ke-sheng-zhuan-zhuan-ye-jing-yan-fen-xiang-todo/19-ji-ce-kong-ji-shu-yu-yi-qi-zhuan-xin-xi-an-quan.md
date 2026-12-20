@@ -34,3 +34,11 @@
 
 最后的结果是大概电院内外总计60+进了13个，其中院内进了3个，院外10个。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **93** 篇，所属章节：**附录**  
+
+上一篇：[← 92. CS19级转入SE经验分享](cs19-ji-zhuan-ru-se-jing-yan-fen-xiang.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[94. 19级工科平台转软件工程分享 →](19-ji-chuan-yuan-zhuan-ruan-jian-gong-cheng-fen-xiang.md)
+<!-- reading-nav-end -->

@@ -94,3 +94,11 @@ gpa只有在极少情况下才有用：转专业，奖学金，保研，出国�
 
 在此特别感谢 qls 和 FrogPresident 对《交大生存手册》项目的推动，相信我们的经验一定可以给读者提供点帮助，祝愿大家都能有美好的未来。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **86** 篇，所属章节：**附录**  
+
+上一篇：[← 85. 人文学院同学分享](ren-wen-xue-yuan-tong-xue-fen-xiang.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[87. 会计学15级同学分享 →](hui-ji-xue-15-ji-tong-xue-fen-xiang.md)
+<!-- reading-nav-end -->

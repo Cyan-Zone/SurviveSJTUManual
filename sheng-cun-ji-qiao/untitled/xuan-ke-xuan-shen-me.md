@@ -18,3 +18,11 @@
 
 [选课社区](https://course.sjtu.plus/)是一个不错的信息来源，在查阅的同时也希望你能分享自己对于课程的体验。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **57** 篇，所属章节：**生存技巧**  
+
+上一篇：[← 56. 我是否一定要选辅修？](wo-shi-fou-yi-ding-yao-xuan-fu-xiu.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[58. 广占坑，占好坑 →](guang-zhan-keng-zhan-hao-keng.md)
+<!-- reading-nav-end -->

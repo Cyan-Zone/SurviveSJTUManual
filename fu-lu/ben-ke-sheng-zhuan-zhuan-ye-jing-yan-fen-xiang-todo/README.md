@@ -8,3 +8,11 @@
 
  内容可包含：为什么想转专业，转专业的准备，转入专业的选拔过程，在新专业的学习体验
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **91** 篇，所属章节：**附录**  
+
+上一篇：[← 90. 日语系 13 级学姐分享](../ben-ke-sheng-zhuan-ye-jie-shao-todo/ri-yu-xi-13-ji-xue-jie-fen-xiang.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[92. CS19级转入SE经验分享 →](cs19-ji-zhuan-ru-se-jing-yan-fen-xiang.md)
+<!-- reading-nav-end -->

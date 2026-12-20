@@ -81,3 +81,11 @@ description: 本文源自Ivan Yang学长个人公众号三年前的投稿，已�
   
 要说的就是这些，写的很乱，想到什么写什么。没有去刻意批判一些交大的教育方式，因为觉得没有必要，只要能够帮助学弟学妹们做出正确的取舍就行了。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **108** 篇，所属章节：**附录**  
+
+上一篇：[← 107. 已经工作学长的人生经验TODO](README.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[109. 软件工程15级-互联网产品经理经验分享 →](ruan-jian-gong-cheng-15-ji-hu-lian-wang-chan-pin-jing-li-jing-yan-fen-xiang.md)
+<!-- reading-nav-end -->

@@ -4,3 +4,11 @@
 
 更新：2020年后交大同学落户上海的门槛大大降低，请参考最新政策。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **48** 篇，所属章节：**访谈集**  
+
+上一篇：[← 47. 考研（TODO)](../kao-yan-todo.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[49. 面对户口，我们应该持有什么样的心态 →](mian-dui-hu-kou-wo-men-ying-gai-chi-you-shen-me-yang-de-xin-tai.md)
+<!-- reading-nav-end -->

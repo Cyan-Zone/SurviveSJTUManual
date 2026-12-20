@@ -4,3 +4,11 @@
 
 详尽的申请步骤超出了本书的范围，请参考相关论坛。
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **23** 篇，所属章节：**访谈集**  
+
+上一篇：[← 22. 出国读什么学位什么专业?](chu-guo-du-shen-me-xue-wei-shen-me-zhuan-ye.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[24. 为了申请出国，大学期间需要准备什么 →](wei-le-shen-qing-chu-guo-da-xue-qi-jian-xu-yao-zhun-bei-shen-me.md)
+<!-- reading-nav-end -->

@@ -17,3 +17,11 @@ description: Lianke
 ![](../../.gitbook/assets/regions.png)
 
 ![](../../.gitbook/assets/job.png)
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **26** 篇，所属章节：**访谈集**  
+
+上一篇：[← 25. 警惕出国中介](jing-ti-chu-guo-zhong-jie.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[27. 做真正的研究 →](../zuo-zhen-zheng-de-yan-jiu/README.md)
+<!-- reading-nav-end -->

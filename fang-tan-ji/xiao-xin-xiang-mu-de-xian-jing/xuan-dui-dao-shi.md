@@ -71,3 +71,11 @@ description: By Lianke Qin
 4. [http://www.cs.virginia.edu/~robins/YouAndYourResearch.html](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
 5. [https://favonia.org/advising.html](https://favonia.org/advising.html)\(我们认为助理教授比较好的指导学生的风格\)
 
+<!-- reading-nav-start -->
+---
+
+**阅读导航**  
+本篇是手册第 **41** 篇，所属章节：**访谈集**  
+
+上一篇：[← 40. 辨别项目的质量](bian-bie-xiang-mu-de-zhi-liang.md)　|　[返回目录](../../SUMMARY.md)　|　下一篇：[42. 团队与合作伙伴 →](tuan-dui-yu-he-zuo-huo-ban.md)
+<!-- reading-nav-end -->
